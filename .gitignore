@@ -1,0 +1,60 @@
+# ── Python ─────────────────────────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+# ── Sanal Ortam ─────────────────────────────────────────────────────────────
+.venv/
+venv/
+env/
+ENV/
+
+# ── API Anahtarları & Gizli Dosyalar ────────────────────────────────────────
+.env
+.anthropic_key
+*.key
+api_keys.json
+*_secrets.json
+
+# ── Veritabanı ──────────────────────────────────────────────────────────────
+*.db
+*.sqlite
+*.sqlite3
+
+# ── Kullanıcı Verileri (kişisel içerik GitHub'a gitmez) ────────────────────
+data/tmp/
+data/*/son_tohum.json
+data/CODEX_DATA/*.md
+data/simyager/*.md
+data/silinis/*.md
+KAYITLAR/
+
+# ── Build & Cache ───────────────────────────────────────────────────────────
+*.egg-info/
+dist/
+build/
+.eggs/
+*.egg
+
+# ── IDE ─────────────────────────────────────────────────────────────────────
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+
+# ── OS ──────────────────────────────────────────────────────────────────────
+.DS_Store
+Thumbs.db
+desktop.ini
+*~
+
+# ── Log & Temp ──────────────────────────────────────────────────────────────
+*.log
+*.tmp
+error_log.txt
+gecmis_log.txt
+
+# ── Streamlit Cache ─────────────────────────────────────────────────────────
+.streamlit/secrets.toml
